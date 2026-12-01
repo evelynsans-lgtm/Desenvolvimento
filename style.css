@@ -483,3 +483,9 @@ button {
     }
 
 }
+.rodape-frase {
+    color: #b75c7b;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 8px;
+}
