@@ -483,3 +483,26 @@ button {
     }
 
 }
+
+.rodape-frase {
+    color: #b75c7b;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.rodape-frase:hover {
+    color: #d982a0;
+    transition: 0.3s ease;
+}
+
+
+@media (max-width: 600px) {
+    .rodape-frase {
+        font-size: 12px;
+        padding: 0 15px;
+    }
+}
